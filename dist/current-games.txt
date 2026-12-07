@@ -1,1 +1,1 @@
-galaga,minesweeper
+breakout,puzzle-bobble
