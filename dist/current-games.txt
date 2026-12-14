@@ -1,1 +1,1 @@
-pacman,galaga
+minesweeper,breakout
