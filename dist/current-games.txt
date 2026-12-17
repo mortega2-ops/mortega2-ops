@@ -1,1 +1,1 @@
-pacman,puzzle-bobble
+breakout,galaga
