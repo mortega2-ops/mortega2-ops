@@ -1,1 +1,1 @@
-minesweeper,bomberman
+galaga,pacman
